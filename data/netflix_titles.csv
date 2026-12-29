@@ -1,0 +1,21 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in
+s1,Movie,Dick Johnson Is Dead,Kirsten Johnson,"Kirsten Johnson, Michael Hilow",United States,"September 25, 2021",2020,PG-13,90 min,Documentaries
+s2,TV Show,Blood & Water,,Ama Qamata,South Africa,"September 24, 2021",2021,TV-MA,2 Seasons,"International TV Shows, TV Dramas, TV Mysteries"
+s3,TV Show,Ganglands,Julien Leclercq,Sami Bouajila,France,"September 24, 2021",2021,TV-MA,1 Season,"Crime TV Shows, International TV Shows, TV Action & Adventure"
+s4,Movie,My Little Pony: A New Generation,Robert Cullen,Vanessa Hudgens,United States,"September 24, 2021",2021,PG,91 min,Children & Family Movies
+s5,TV Show,Midnight Mass,Mike Flanagan,Kate Siegel,United States,"September 24, 2021",2021,TV-MA,1 Season,"TV Dramas, TV Horror, TV Mysteries"
+s6,Movie,Ankahi Kahaniya,Ashwiny Iyer Tiwari,Abhishek Banerjee,India,"September 17, 2021",2021,TV-14,110 min,"Dramas, Independent Movies, International Movies"
+s7,TV Show,Kota Factory,Raghav Subbu,Jitendra Kumar,India,"September 24, 2021",2021,TV-MA,2 Seasons,"International TV Shows, Romantic TV Shows, TV Comedies"
+s8,Movie,Jaws,Steven Spielberg,Roy Scheider,United States,"September 16, 2021",1975,PG,124 min,"Action & Adventure, Classic Movies, Dramas"
+s9,Movie,The Starling,Theodore Melfi,Melissa McCarthy,United States,"September 24, 2021",2021,PG-13,104 min,"Comedies, Dramas"
+s10,TV Show,Squid Game,Hwang Dong-hyuk,Lee Jung-jae,South Korea,"September 17, 2021",2021,TV-MA,1 Season,"International TV Shows, TV Dramas, TV Thrillers"
+s11,Movie,Haseen Dillruba,Vinil Mathew,Taapsee Pannu,India,"July 2, 2021",2021,TV-MA,136 min,"International Movies, Romantic Movies, Thrillers"
+s12,Movie,Extraction,Sam Hargrave,Chris Hemsworth,"United States, India","April 24, 2020",2020,R,117 min,"Action & Adventure"
+s13,TV Show,Sacred Games,Vikramaditya Motwane,Saif Ali Khan,"India, United States","August 15, 2019",2019,TV-MA,2 Seasons,"Crime TV Shows, International TV Shows, TV Dramas"
+s14,Movie,Inception,Christopher Nolan,Leonardo DiCaprio,"United States, United Kingdom","July 1, 2020",2010,PG-13,148 min,"Action & Adventure, Sci-Fi & Fantasy, Thrillers"
+s15,TV Show,Money Heist,Álex Pina,Úrsula Corberó,Spain,"September 3, 2021",2021,TV-MA,5 Seasons,"Crime TV Shows, International TV Shows, Spanish-Language TV Shows"
+s16,Movie,Ludo,Anurag Basu,Abhishek Bachchan,India,"November 12, 2020",2020,TV-MA,150 min,"Comedies, Dramas, International Movies"
+s17,TV Show,Stranger Things,The Duffer Brothers,Winona Ryder,United States,"July 4, 2019",2019,TV-14,3 Seasons,"TV Horror, TV Mysteries, TV Sci-Fi & Fantasy"
+s18,Movie,3 Idiots,Rajkumar Hirani,Aamir Khan,India,"August 1, 2019",2009,PG-13,164 min,"Comedies, Dramas, International Movies"
+s19,TV Show,Delhi Crime,Richie Mehta,Shefali Shah,"India, Canada","March 22, 2019",2019,TV-MA,1 Season,"Crime TV Shows, International TV Shows, TV Dramas"
+s20,Movie,The Social Dilemma,Jeff Orlowski,Tristan Harris,United States,"September 9, 2020",2020,PG-13,94 min,Documentaries
